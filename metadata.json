@@ -1,0 +1,9 @@
+{
+    "uuid": "volume-osd-percentage@danielvedovato.it",
+    "name": "Volume OSD Percentage",
+    "description": "Displays the output volume percentage next to the native GNOME Shell OSD level bar.",
+    "shell-version": [
+        "46"
+    ],
+    "version": 1
+}
