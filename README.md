@@ -6,6 +6,10 @@ A minimal GNOME Shell extension that adds the output volume percentage to the ri
 
 The original icon, level bar, theme, position, animations and timeout are preserved. The OSD becomes wider only to accommodate the percentage.
 
+## Preview
+
+![Native GNOME volume OSD displaying 50%](assets/screenshot.png)
+
 ## Compatibility
 
 - GNOME Shell 46 (Ubuntu 24.04).
