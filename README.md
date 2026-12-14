@@ -1,14 +1,24 @@
-# Volume OSD Percentage
+<p align="center">
+  <img src="assets/icon.png" alt="Volume OSD Percentage icon" width="192">
+</p>
 
-<img src="assets/icon.png" alt="Volume OSD Percentage icon" width="128">
+<h1 align="center">Volume OSD Percentage</h1>
 
-A minimal GNOME Shell extension that adds the output volume percentage to the right of the native on-screen display (OSD) level bar.
+<p align="center">A minimal volume percentage indicator for the native GNOME Shell OSD.</p>
+
+<p align="center">
+  <img alt="Version 1.0.0" src="https://img.shields.io/badge/version-1.0.0-blue">
+  <img alt="GNOME Shell 46" src="https://img.shields.io/badge/GNOME%20Shell-46-blue">
+  <a href="LICENSE"><img alt="License GPL-2.0-or-later" src="https://img.shields.io/badge/license-GPL--2.0--or--later-green"></a>
+</p>
 
 The original icon, level bar, theme, position, animations and timeout are preserved. The OSD becomes wider only to accommodate the percentage.
 
 ## Preview
 
-![Native GNOME volume OSD displaying 50%](assets/screenshot.png)
+<p align="center">
+  <img src="assets/screenshot.png" alt="Native GNOME volume OSD displaying 50%" width="321">
+</p>
 
 ## Compatibility
 
