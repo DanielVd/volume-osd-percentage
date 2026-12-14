@@ -7,7 +7,7 @@
 <p align="center">A minimal volume percentage indicator for the native GNOME Shell OSD.</p>
 
 <p align="center">
-  <img alt="Version 1.0.0" src="https://img.shields.io/badge/version-1.0.0-blue">
+  <img alt="Version 1.0.1" src="https://img.shields.io/badge/version-1.0.1-blue">
   <img alt="GNOME Shell 46" src="https://img.shields.io/badge/GNOME%20Shell-46-blue">
   <a href="LICENSE"><img alt="License GPL-2.0-or-later" src="https://img.shields.io/badge/license-GPL--2.0--or--later-green"></a>
 </p>
