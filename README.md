@@ -1,5 +1,7 @@
 # Volume OSD Percentage
 
+<img src="assets/icon.png" alt="Volume OSD Percentage icon" width="128">
+
 A minimal GNOME Shell extension that adds the output volume percentage to the right of the native on-screen display (OSD) level bar.
 
 The original icon, level bar, theme, position, animations and timeout are preserved. The OSD becomes wider only to accommodate the percentage.
